@@ -10,6 +10,13 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  /* Client Branding - Blue Theme */
+  --color-primary: #2563eb;
+  /* Blue 600 - Professional and Vivid */
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #1a1a1a;
+  --color-secondary-foreground: #ffffff;
 }
 
 @media (prefers-color-scheme: dark) {
