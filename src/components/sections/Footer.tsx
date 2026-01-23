@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Youtube, Facebook, Instagram, Phone, MapPin } from "lucide-react";
 
 export function Footer() {
@@ -7,14 +8,14 @@ export function Footer() {
             <div className="container mx-auto px-4">
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
                     {/* Brand */}
-                    {/* Brand */}
                     <div>
                         {/* <h3 className="text-2xl font-bold text-white mb-4">ESN Elétrica</h3> */}
                         <div className="relative w-64 h-24 mb-6">
-                            <img
+                            <Image
                                 src="/images/logo_esn.png"
                                 alt="ESN Elétrica"
-                                className="w-full h-full object-contain brightness-0 invert opacity-90"
+                                fill
+                                className="object-contain brightness-0 invert opacity-90"
                             />
                         </div>
                         <p className="mb-6 text-sm">
@@ -33,7 +34,7 @@ export function Footer() {
                         <div className="flex flex-col gap-2">
                             <Link href="/politica-privacidade" className="hover:text-primary transition-colors text-sm">Política de privacidade</Link>
                             <Link href="/termos" className="hover:text-primary transition-colors text-sm">Termos de uso</Link>
-                            <span className="text-sm mt-4 italic">"Efésios 3:20"</span>
+                            <span className="text-sm mt-4 italic">&quot;Efésios 3:20&quot;</span>
                         </div>
                     </div>
 
